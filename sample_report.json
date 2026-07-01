@@ -1,0 +1,155 @@
+{
+    "system": {
+        "name": "HOSTNAME",
+        "login": "username",
+        "versions": "10.0.26200",
+        "machinen": "AMD64",
+        "OS BUILD": "Windows-11-10.0.26200-SP0",
+        "OS": "Windows",
+        "CPU": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+        "timestamp": "2026-07-01T12:00:00.000000",
+        "is_Admin": "None",
+        "potato_attack": "None",
+        "can_dump_lsass": "None",
+        "UAC": "Yes",
+        "Mandatory Label": "Medium"
+    },
+    "patches": {
+        "CVE-2020-0796": "YES",
+        "CVE-2021-34527": "YES",
+        "CVE-2020-1472": "YES"
+    },
+    "defense": {
+        "WinDefender": "RUNNING",
+        "antivirus": [
+            "avp.exe",
+            "avpui.exe"
+        ],
+        "exclusions": {
+            "packs": [],
+            "process": [],
+            "extensions": []
+        },
+        "AppLocker": "not configured",
+        "firewall": {
+            "domain": {
+                "state": "ON",
+                "inbound": "BlockInbound",
+                "outbound": "AllowOutbound",
+                "log_dropped": "Disable"
+            },
+            "private": {
+                "state": "ON",
+                "inbound": "BlockInbound",
+                "outbound": "AllowOutbound",
+                "log_dropped": "Disable"
+            },
+            "public": {
+                "state": "ON",
+                "inbound": "BlockInbound",
+                "outbound": "AllowOutbound",
+                "log_dropped": "Disable"
+            }
+        }
+    },
+    "network": {
+        "interfaces": {
+            "Ethernet": {
+                "ipv4": "192.168.1.100",
+                "netmask": "255.255.255.0",
+                "mac": "aa:bb:cc:dd:ee:ff"
+            }
+        },
+        "arp-table": [
+            {
+                "ip": "192.168.1.1",
+                "mac": "11:22:33:44:55:66",
+                "type": "dynamic"
+            }
+        ],
+        "ports": [
+            {
+                "proto": "TCP",
+                "local_ip": "0.0.0.0",
+                "local_port": "445",
+                "state": "LISTENING",
+                "pid": 4,
+                "process_name": "System"
+            }
+        ],
+        "DNS_cache": "...",
+        "wifi_profiles": [],
+        "smb_shares": []
+    },
+    "credentials": {
+        "lsassPID": 680,
+        "ConsoleHost_history": "...",
+        "saved_credentials": [],
+        "sam_dump": {
+            "status": "not admin"
+        },
+        "browser_passwords": [
+            {
+                "browser": "Chrome",
+                "path": "C:\\Users\\...\\Login Data",
+                "exists": false
+            },
+            {
+                "browser": "Edge",
+                "path": "C:\\Users\\...\\Login Data",
+                "exists": true
+            },
+            {
+                "browser": "Firefox",
+                "path": "C:\\Users\\...\\Profiles",
+                "exists": false
+            }
+        ],
+        "autologin": {
+            "DefaultUserName": null,
+            "DefaultPassword": null,
+            "DefaultDomainName": null
+        },
+        "rdp_sessions": []
+    },
+    "persistence": {
+        "autorun_registry": [
+            {
+                "hive": "HKCU",
+                "name": "OneDrive",
+                "path": "C:\\Users\\...\\OneDrive.exe"
+            }
+        ],
+        "scheduled_tasks": [
+            {
+                "name": "\\Microsoft\\Windows\\UpdateOrchestrator\\Reboot",
+                "task_to_run": "MusNotification.exe",
+                "run_as": "SYSTEM",
+                "schedule": "At logon",
+                "status": "Ready"
+            }
+        ],
+        "services": [
+            {
+                "name": "Spooler",
+                "display": "Print Spooler",
+                "state": "RUNNING",
+                "binary_path": "C:\\Windows\\System32\\spoolsv.exe",
+                "start_type": "AUTO_START",
+                "binary_writable": false
+            }
+        ],
+        "writable_folders": [
+            {
+                "path": "C:\\Windows\\Temp",
+                "writable": true
+            }
+        ],
+        "writable_services": []
+    },
+    "metadata": {
+        "hostname": "HOSTNAME",
+        "timestamp": "2026-07-01T12:00:00.000000",
+        "version": "1.0"
+    }
+}
