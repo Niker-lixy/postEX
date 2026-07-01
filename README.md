@@ -62,6 +62,6 @@ Optionally, PostEX can send the report to an LLM via OpenRouter API for automati
 ## Installation
 
 ```bash
-git clone https://github.com/nekipelov/postex.git
-cd postex
+git clone https://github.com/Niker-lixy/postEX.git
+cd postEX
 pip install -r requirements.txt
